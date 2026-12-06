@@ -1,0 +1,13 @@
+{
+ "embedder": "openai:text-embedding-3-small",
+ "dim": 1536,
+ "chunks": 82,
+ "by_library": {
+  "essex": 30,
+  "american": 22,
+  "iit": 24,
+  "demo": 6
+ },
+ "built_at": "2026-12-06T16:40:47Z",
+ "embedding_tokens": 14475
+}

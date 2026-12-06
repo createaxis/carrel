@@ -1,0 +1,8 @@
+{
+ "url": "https://answers.library.american.edu/faq/174550",
+ "question": "Is there a free site to test the readability or reading grade level of a document?",
+ "answer": "A readability score is a computer-calculated index which can tell you roughly what level of education someone will need to be able to read a piece of text easily. It is recommended that documents for the general public be written on an 8th grade reading level.\nMicrosoft Word has the option to provide Flesch Reading Ease and Flesch-Kincaid Grade Level scores:\n- In Windows, go to File > Options > Proofing and select \"Show readability statistics.\"\n- On a Mac, go to Preferences > Authoring and Proofing Tools and click Spelling and Grammar; then under Grammar, select \"Check grammar with spelling\" and \"Show readability statistics.\"\nThe reading level/readability of a document can be tested at this site: https://readable.io/ There is no charge for occasional use.",
+ "topics": [],
+ "library": "american",
+ "fetched_at": "2026-12-06"
+}

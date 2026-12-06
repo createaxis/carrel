@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carrel: what we're building</title>
+<style>
+  :root{--ink:#14183a;--ink2:#4a5175;--iris:#5a3fe0;--sky:#3f6cf0;--mint:#0f9f6e;--amber:#c27803;--line:#e6e8f3;--bg:#f6f7fc}
+  *{box-sizing:border-box}body{margin:0;font:16px/1.6 "Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:920px;margin:0 auto;padding:40px 20px 60px}
+  .hero{background:linear-gradient(135deg,#0b1340,#1c2fa8 60%,#5a3fe0);color:#fff;border-radius:22px;padding:40px}
+  .tag{display:inline-block;font-size:12px;letter-spacing:2px;font-weight:700;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:5px 12px}
+  h1{font-size:38px;font-weight:300;margin:16px 0 8px;line-height:1.15}h1 i{font-family:Georgia,serif}
+  .hero p{color:#dfe6ff;font-size:17px;margin:0;max-width:640px}
+  h2{font-size:22px;margin:40px 0 14px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .steps{display:grid;gap:10px;grid-template-columns:repeat(5,1fr)}
+  .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;font-size:14px;color:var(--ink2)}
+  .step b{display:block;color:var(--ink);font-size:15px;margin:6px 0 2px}.n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--iris);color:#fff;font-weight:700;font-size:13px}
+  .chat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+  .q{background:var(--bg);border-radius:12px;padding:10px 14px;display:inline-block;margin-bottom:10px}
+  .a{border-left:3px solid var(--mint);padding:4px 14px}.cite{background:#ece9ff;color:var(--iris);border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700}
+  .no{border-left-color:var(--amber)}.btn{display:inline-block;margin-top:8px;border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:600}
+  .k{font-size:13px;color:var(--ink2)}.card h3{margin:0 0 6px;font-size:16px}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14.5px}
+  td,th{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--bg);font-size:12px;letter-spacing:1px;color:var(--ink2)}
+  @media(max-width:720px){.steps{grid-template-columns:1fr 1fr}h1{font-size:30px}}
+</style>
+</head>
+<body><div class="wrap">
+
+<div class="hero">
+  <span class="tag">WHAT WE'RE BUILDING</span>
+  <h1>Carrel: <i>ask the library,</i> get the page.</h1>
+  <p>An AI assistant that answers library questions only from the library's own web pages, always shows the source, and passes the question to a librarian when it isn't sure.</p>
+</div>
+
+<h2>The problem, in one paragraph</h2>
+<div class="card">Libraries already publish the answers to most questions: opening hours, how to renew a book, laptop loans, printing, room booking. But students ask at midnight, the help desk is closed, and the right page is three clicks deep. Generic chatbots make things up. Libraries need an assistant they can <b>trust</b>.</div>
+
+<h2>What it looks like</h2>
+<div class="grid">
+  <div class="chat"><div class="q">How long can I borrow a laptop?</div>
+    <div class="a">Laptops can be borrowed for <b>4 hours</b> and must stay in the building <span class="cite">1</span>. You can renew once if no one is waiting <span class="cite">2</span>.
+    <div class="k" style="margin-top:6px">✓ Checked by a second AI · 2 of 2 sentences supported</div></div></div>
+  <div class="chat"><div class="q">Can I bring my dog?</div>
+    <div class="a no">I couldn't find this in the library's pages, so I won't guess.<br><span class="btn">Pass to a librarian →</span></div></div>
+</div>
+
+<h2>How it works: 5 simple steps</h2>
+<div class="steps">
+  <div class="step"><span class="n">1</span><b>Protect</b>Remove names, emails and card numbers; block trick questions</div>
+  <div class="step"><span class="n">2</span><b>Find</b>Search the library's own pages for the best passages</div>
+  <div class="step"><span class="n">3</span><b>Write</b>Claude writes a short answer, citing every fact</div>
+  <div class="step"><span class="n">4</span><b>Check</b>GPT-5.5, from another company, checks each sentence against the sources</div>
+  <div class="step"><span class="n">5</span><b>Answer or hand off</b>Show the answer, or say "I don't know" and offer a librarian</div>
+</div>
+
+<h2>Four screens</h2>
+<div class="grid">
+  <div class="card"><h3>💬 Ask</h3><span class="k">For students and the public: ask anything, get a sourced answer, switch between libraries.</span></div>
+  <div class="card"><h3>🗂️ Librarian desk</h3><span class="k">For staff: AI-drafted replies with sources. Approve, edit or discard. Nothing is sent without a person.</span></div>
+  <div class="card"><h3>📊 Quality</h3><span class="k">For managers: accuracy on 40 test questions, honest "don't know"s, and cost per answer.</span></div>
+  <div class="card"><h3>🔍 Under the hood</h3><span class="k">For engineers: every step of an answer, every AI call and its cost, and exactly what the AI was shown.</span></div>
+</div>
+
+<h2>Why it's high value</h2>
+<table>
+  <tr><th>FOR LIBRARIES</th><th>FOR A LIBRARY SOFTWARE COMPANY</th></tr>
+  <tr><td>Answers 24/7 from their own pages, with no made-up policies</td><td>A ready pattern for adding trustworthy AI to help-desk and research-guide products</td></tr>
+  <tr><td>Fewer repeat questions; faster replies for staff</td><td>Proof of the hard parts: citations, "don't know", quality tests, cost control</td></tr>
+  <tr><td>Unanswered questions turn into suggested new FAQ entries</td><td>Content-gap insights become a feature customers would pay for</td></tr>
+</table>
+
+<h2>Why people can trust it</h2>
+<div class="grid">
+  <div class="card"><h3>🔗 Sources on every answer</h3><span class="k">Every fact links to the exact page.</span></div>
+  <div class="card"><h3>🙋 Honest "I don't know"</h3><span class="k">No guessing; it hands off to a person.</span></div>
+  <div class="card"><h3>👥 Two AIs, two companies</h3><span class="k">One writes, the other checks.</span></div>
+  <div class="card"><h3>🔒 Privacy first</h3><span class="k">Personal details are removed before any AI sees them.</span></div>
+</div>
+
+<h2>Built with</h2>
+<div class="card k">Claude Sonnet 5.5 (writes) · GPT-5.5 (checks) · Python, FastAPI, LangGraph (backend on Railway) · Next.js, Tailwind (website on Vercel) · open source on GitHub. Runs free in demo mode with no API keys.</div>
+
+</div></body>
+</html>

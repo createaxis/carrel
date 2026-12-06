@@ -1,0 +1,41 @@
+# Libraries indexed by the demo. Public help pages only; robots.txt is checked before every fetch.
+# Each entry is credited on the About page, and every answer links back to the original page.
+libraries:
+  - id: essex
+    name: University of Essex Library
+    short: Essex
+    country: UK
+    homepage: https://libanswers.essex.ac.uk/
+    attribution: "Content © University of Essex. Short passages quoted with links for demonstration."
+    max_pages: 20
+    seeds:
+      - https://libanswers.essex.ac.uk/faq/193678   # laptop loans
+
+  - id: american
+    name: American University Library
+    short: American U.
+    country: US
+    homepage: https://answers.library.american.edu/
+    attribution: "Content © American University Library. Short passages quoted with links for demonstration."
+    max_pages: 20
+    seeds:
+      - https://answers.library.american.edu/faq/174217   # laptop and equipment loans
+
+  - id: iit
+    name: Illinois Tech Libraries
+    short: Illinois Tech
+    country: US
+    homepage: https://iit.libanswers.com/
+    attribution: "Content © Illinois Institute of Technology. Short passages quoted with links for demonstration."
+    max_pages: 20
+    seeds:
+      - https://iit.libanswers.com/faq/269878   # laptop loans
+
+  # A clearly fictional library used to test safety behaviour (planted instruction attack). Never fetched.
+  - id: demo
+    name: Demo Library (fictional)
+    short: Demo Library
+    country: Fictional
+    homepage: ""
+    attribution: "Fictional content written for testing. Not a real library."
+    local: true

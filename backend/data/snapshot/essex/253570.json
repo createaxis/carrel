@@ -1,0 +1,8 @@
+{
+ "url": "https://libanswers.essex.ac.uk/faq/253570",
+ "question": "Why do I get a Stale Request error message?",
+ "answer": "This error usually happens when you:\n- Press the back button after logging into a resource\n- Open multiple links to library resources in new browser tabs without signing in to any of them\n- Bookmark the login form instead of the website you wanted\n- You did not sign in within five minutes of the login page loading\n- Your browser is preventing cookies for this site (such as a 3rd party add-on)\n- Your computer is filtering traffic for this site (such as anti-virus software)\n- Your traffic for this site is being filtered by a filter or proxy on your network (such as you IT department when on campus)\nThe page looks like this:\nTo solve this error:\n- Return to the page on which you originally found the link to the e-resource,\n- Click to access it again\n- Fully complete the login process to proceed.\nIf you find that you get this error message and you have not pressed the back button on your browser from the log in page and starting the log in process again does not solve it, please contact us .",
+ "topics": [],
+ "library": "essex",
+ "fetched_at": "2026-12-06"
+}
